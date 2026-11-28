@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="140dp"
+    android:viewportWidth="180"
+    android:viewportHeight="140">
+
+    <!-- Soft background accent circle -->
+    <path
+        android:fillColor="#DCE4EE"
+        android:pathData="M90,18 A52,52 0 1,1 89.9,18 Z" />
+
+    <!-- Conference / study table -->
+    <path
+        android:fillColor="#93C5FD"
+        android:pathData="M45,56 L135,56 C140,56 144,60 144,65 L144,85 C144,90 140,94 135,94 L45,94 C40,94 36,90 36,85 L36,65 C36,60 40,56 45,56 Z" />
+    <path
+        android:fillColor="#BFDBFE"
+        android:pathData="M48,60 L132,60 C136,60 139,63 139,67 L139,83 C139,87 136,90 132,90 L48,90 C44,90 41,87 41,83 L41,67 C41,63 44,60 48,60 Z" />
+
+    <!-- Documents & laptops on table -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,66 L102,66 L102,82 L78,82 Z" />
+    <path
+        android:fillColor="#00797B"
+        android:pathData="M82,70 L98,70 L98,72 L82,72 Z M82,75 L94,75 L94,77 L82,77 Z" />
+    <path
+        android:fillColor="#334155"
+        android:pathData="M50,65 L68,65 L68,78 L50,78 Z" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M52,67 L66,67 L66,75 L52,75 Z" />
+    <path
+        android:fillColor="#334155"
+        android:pathData="M112,72 L130,72 L130,85 L112,85 Z" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M114,74 L128,74 L128,82 L114,82 Z" />
+
+    <!-- Top left person -->
+    <path
+        android:fillColor="#1E3A8A"
+        android:pathData="M52,40 C52,33 66,33 66,40 L68,54 L50,54 Z" />
+    <path
+        android:fillColor="#FDBA74"
+        android:pathData="M59,24 A7,7 0 1,1 58.9,24 Z" />
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M52,29 C52,22 66,22 66,29 C63,26 55,26 52,29 Z" />
+
+    <!-- Top right person (lecturer / student) -->
+    <path
+        android:fillColor="#00797B"
+        android:pathData="M106,38 C106,31 122,31 122,38 L124,54 L104,54 Z" />
+    <path
+        android:fillColor="#FDBA74"
+        android:pathData="M114,22 A7,7 0 1,1 113.9,22 Z" />
+    <path
+        android:fillColor="#334155"
+        android:pathData="M107,26 C108,20 120,20 121,26 C118,24 110,24 107,26 Z" />
+
+    <!-- Bottom left person -->
+    <path
+        android:fillColor="#EF4444"
+        android:pathData="M48,96 C48,89 66,89 66,96 L64,112 L50,112 Z" />
+    <path
+        android:fillColor="#FDBA74"
+        android:pathData="M57,100 A7,7 0 1,1 56.9,100 Z" />
+    <path
+        android:fillColor="#451A03"
+        android:pathData="M49,104 C49,97 65,97 65,104 L63,115 L51,115 Z" />
+
+    <!-- Bottom right person -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M106,96 C106,89 124,89 124,96 L122,112 L108,112 Z" />
+    <path
+        android:fillColor="#FDBA74"
+        android:pathData="M115,100 A7,7 0 1,1 114.9,100 Z" />
+    <path
+        android:fillColor="#7C2D12"
+        android:pathData="M107,105 C108,98 122,98 123,105 L121,115 L109,115 Z" />
+
+    <!-- Left & Right chairs -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M24,64 C20,64 18,68 18,74 C18,80 20,84 24,84 L32,84 L32,64 Z" />
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M156,64 C160,64 162,68 162,74 C162,80 160,84 156,84 L148,84 L148,64 Z" />
+</vector>

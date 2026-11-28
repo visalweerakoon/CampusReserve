@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal_primary">#00797B</color>
+    <color name="teal_header">#00898B</color>
+    <color name="teal_dark">#005F61</color>
+    <color name="teal_light_tint">#133B3C</color>
+
+    <color name="auth_screen_bg">#161819</color>
+    <color name="auth_card_bg">#242628</color>
+    <color name="auth_card_stroke">#383B3E</color>
+    <color name="auth_input_bg">#1C1E20</color>
+    <color name="auth_input_stroke">#454A4F</color>
+    <color name="illustration_card_bg">#E5E7EB</color>
+
+    <color name="dashboard_bg">#212121</color>
+    <color name="schedule_card_bg">#333333</color>
+    <color name="schedule_card_stroke">#424242</color>
+    <color name="dropdown_pill_bg">#333333</color>
+    <color name="bottom_nav_bg">#2B2B2B</color>
+    <color name="bottom_nav_icon_inactive">#E2E8F0</color>
+
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#B0B8BC</color>
+    <color name="header_title_color">#0A1414</color>
+    <color name="divider_color">#555555</color>
+
+    <color name="status_confirmed_bg">#16A34A</color>
+    <color name="status_pending_bg">#D97706</color>
+    <color name="status_cancelled_bg">#DC2626</color>
+</resources>

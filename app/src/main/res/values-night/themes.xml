@@ -1,0 +1,18 @@
+<resources>
+    <style name="Theme.CampusReserve" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/teal_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/teal_light_tint</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+        <item name="colorSecondary">@color/teal_header</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:windowBackground">@color/dashboard_bg</item>
+        <item name="android:statusBarColor">@color/teal_header</item>
+    </style>
+
+    <style name="CampusBottomNavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/teal_primary</item>
+        <item name="android:width">52dp</item>
+        <item name="android:height">38dp</item>
+    </style>
+</resources>

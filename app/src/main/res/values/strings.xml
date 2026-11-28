@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">CampusReserve</string>
+    <string name="welcome_title">LAB &amp; LECTURE HALL\nRESERVATION\nSYSTEM</string>
+    <string name="login_caps">LOGIN</string>
+    <string name="register_caps">REGISTER</string>
+    <string name="user_id_label">User ID</string>
+    <string name="password_label">Password</string>
+    <string name="confirm_password_label">Confirm Password</string>
+    <string name="full_name_label">Full Name</string>
+    <string name="role_label">Role</string>
+    <string name="department_label">Course / Department</string>
+    <string name="value_hint">Value</string>
+    <string name="sign_in">Sign In</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="create_account">Create Account</string>
+    <string name="already_have_account">Already have an account? Sign In</string>
+    <string name="dashboard_title">Dashboard</string>
+    <string name="todays_schedule">TODAY\'S SCHEDULE</string>
+    <string name="check_button">Check</string>
+    <string name="nav_home">Dashboard</string>
+    <string name="nav_reservations">Schedules</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_settings">Settings</string>
+    <string name="demo_credentials_hint">Demo Student: STU001 / pass123  •  Lecturer: LEC001 / pass123</string>
+</resources>
